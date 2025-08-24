@@ -1,0 +1,194 @@
+/* Root Theme */
+:root {
+  --primary-color: #4facfe;
+  --secondary-color: #00f2fe;
+  --accent-color: #ff8c42;
+  --bg-color: #f0f4f8;
+  --card-bg: #ffffff;
+  --text-dark: #213547;
+  --text-light: #ffffff;
+  --font-family: "Poppins", "Segoe UI", sans-serif;
+}
+
+/* Global Styles */
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  font-family: var(--font-family);
+  color: var(--text-dark);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Headings */
+h1 {
+  font-size: 3em;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+  transition: color 0.3s ease;
+}
+
+h1:hover {
+  color: var(--accent-color);
+}
+
+/* Links */
+a {
+  font-weight: 600;
+  color: var(--text-light);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+a:hover {
+  color: var(--accent-color);
+}
+
+/* Cards (for weather info) */
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 1rem auto;
+  max-width: 400px;
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 16px 30px rgba(0,0,0,0.25);
+}
+
+/* Buttons */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.6em 1.5em;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: var(--font-family);
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: var(--text-light);
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
+}
+
+/* Weather text */
+.weather-info {
+  font-size: 1.2em;
+  margin: 0.5em 0;
+  color: var(--text-dark);
+}
+
+/* Light Mode (Auto Switch) */
+@media (prefers-color-scheme: light) {
+  body {
+    background: linear-gradient(135deg, #f9f9f9, #e3f2fd);
+  }
+  h1 {
+    color: var(--text-dark);
+  }
+  .card {
+    background: #ffffff;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+
+ body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+} 
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
